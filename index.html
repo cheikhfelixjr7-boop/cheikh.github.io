@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Resto kay takamtikou</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">Resto kay takamtikou</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#accueil">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                href="#"
+                data-bs-toggle="modal"
+                data-bs-target="#menuModal"
+                >Notre Menu</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#offres">Offres spéciales</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#reservation">Réservation</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#galerie">Galerie</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#temoignages">Témoignages</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <section id="accueil" class="hero-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 mx-auto text-center">
+            <h1 class="display-3 fw-bold mb-4">Kay takamtikou resto</h1>
+            <p class="lead mb-4">
+              Découvrez une expérience culinaire exceptionnelle alliant
+              tradition et innovation
+            </p>
+            <a href="#reservation" class="btn btn-primary btn-lg me-3"
+              >Réserver une table</a
+            >
+            <a
+              href="#"
+              class="btn btn-outline-light btn-lg"
+              data-bs-toggle="modal"
+              data-bs-target="#menuModal"
+              >Voir le menu</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="offres" class="py-5 bg-light">
+      <div class="container py-5">
+        <h2 class="section-title">Offres Spéciales</h2>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 border-0 shadow">
+              <img
+                src="https://images.unsplash.com/photo-1600891964092-4316c288032e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+                class="card-img-top"
+                alt="Menu Dégustation"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Menu Dégustation</h5>
+                <p class="card-text">
+                  Profitez de notre menu découverte en 5 services avec du bouye
+                  ou bissapp pour 25 000 FCF par personne.
+                </p>
+                <p class="text-primary fw-bold">Valable jusqu'au 30/11/2025</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 border-0 shadow">
+              <img
+                src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+                class="card-img-top"
+                alt="Dîner aux Chandelles"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Dîner aux Chandelles</h5>
+                <p class="card-text">
+                  Vivez une expérience romantique avec notre menu spécial et une
+                  bouteille de jus offerte.
+                </p>
+                <p class="text-primary fw-bold">Tous les vendredis soir</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 border-0 shadow">
+              <img
+                src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+                class="card-img-top"
+                alt="Déjeuner Affaires"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Nos Déjeuner</h5>
+                <p class="card-text">
+                  Formule rapide et délicieuse pour les professionnels. Entrée +
+                  plat ou plat + dessert à 7000FCF.
+                </p>
+                <p class="text-primary fw-bold">Du lundi au vendredi midi</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="reservation" class="py-5">
+      <div class="container py-5">
+        <h2 class="section-title">Réservation</h2>
+        <div class="row">
+          <div class="col-lg-8 mx-auto">
+            <div class="reservation-form">
+              <form id="reservationForm">
+                <div class="row">
+                  <div class="col-md-6 mb-3">
+                    <label for="name" class="form-label">Nom complet</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="name"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <label for="phone" class="form-label">Téléphone</label>
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="phone"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <label for="guests" class="form-label"
+                      >Nombre de personnes</label
+                    >
+                    <select class="form-select" id="guests" required>
+                      <option value="1">1 personne</option>
+                      <option value="2">2 personnes</option>
+                      <option value="3">3 personnes</option>
+                      <option value="4">4 personnes</option>
+                      <option value="5">5+ personnes</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <label for="date" class="form-label">Date</label>
+                    <input
+                      type="date"
+                      class="form-control"
+                      id="date"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <label for="time" class="form-label">Heure</label>
+                    <input
+                      type="time"
+                      class="form-control"
+                      id="time"
+                      required
+                    />
+                  </div>
+                  <div class="col-12 mb-3">
+                    <label for="message" class="form-label"
+                      >Demandes spéciales</label
+                    >
+                    <textarea
+                      class="form-control"
+                      id="message"
+                      rows="3"
+                    ></textarea>
+                  </div>
+                  <div class="col-12 text-center">
+                    <button type="submit" class="btn btn-primary">
+                      Réserver maintenant
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="galerie" class="py-5 bg-light">
+      <div class="container py-5">
+        <h2 class="section-title">Galerie</h2>
+        <div class="row">
+          <div class="col-md-4 gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1469&q=80"
+              alt="Plat 1"
+            />
+          </div>
+          <div class="col-md-4 gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1415&q=80"
+              alt="Plat 2"
+            />
+          </div>
+          <div class="col-md-4 gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1074&q=80"
+              alt="Plat 3"
+            />
+          </div>
+          <div class="col-md-4 gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+              alt="Intérieur"
+            />
+          </div>
+          <div class="col-md-4 gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1465&q=80"
+              alt="Cuisine"
+            />
+          </div>
+          <div class="col-md-4 gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1576854284880-3200b1c6d614?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=686&q=80"
+              alt="Dessert"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="temoignages" class="py-5">
+      <div class="container py-5">
+        <h2 class="section-title">Témoignages</h2>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="testimonial-card">
+              <div class="testimonial-text">
+                <p>
+                  "Une expérience culinaire exceptionnelle ! Chaque plat était
+                  une œuvre d'art. Le service était impeccable et l'ambiance
+                  raffinée mani yena safle way."
+                </p>
+              </div>
+              <div class="testimonial-author">
+                <p>- Ame Bongo.,Yeumbeul</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="testimonial-card">
+              <div class="testimonial-text">
+                <p>
+                  "J'ai célébré mon anniversaire ici et ce fut magique. La
+                  nourriture était divine et l'attention aux détails
+                  impressionnante."
+                </p>
+              </div>
+              <div class="testimonial-author">
+                <p>- Abdou Ndiaye., Pikine</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="testimonial-card">
+              <div class="testimonial-text">
+                <p>
+                  "Le meilleur restaurant que j'aie jamais visité. Les saveurs
+                  étaient incroyables et la présentation des plats
+                  spectaculaire."
+                </p>
+              </div>
+              <div class="testimonial-author">
+                <p>- Sophie M., Dakar</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="py-5 bg-light">
+      <div class="container py-5">
+        <h2 class="section-title">Contact</h2>
+        <div class="row">
+          <div class="col-lg-6 mb-4">
+            <div class="contact-info">
+              <h3 class="mb-4">Nos Coordonnées</h3>
+              <p>
+                <i class="fas fa-map-marker-alt"></i> Niague route de lac rose
+              </p>
+              <p><i class="fas fa-phone"></i> +221 77 777 77 77</p>
+              <p><i class="fas fa-envelope"></i> Kaytakamtiku@gmail.com</p>
+              <h4 class="mt-4 mb-3">Horaires d'ouverture</h4>
+              <p>Lundi - Vendredi: 12h - 14h30 / 19h - 22h30</p>
+              <p>Samedi: 19h - 23h</p>
+              <p>Dimanche: Fermé</p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="reservation-form">
+              <h3 class="mb-4">Envoyez-nous un message</h3>
+              <form id="contactForm">
+                <div class="mb-3">
+                  <label for="contactName" class="form-label"
+                    >Nom complet</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="contactName"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="contactEmail" class="form-label">Email</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="contactEmail"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="contactSubject" class="form-label">Sujet</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="contactSubject"
+                    required
+                  />
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
